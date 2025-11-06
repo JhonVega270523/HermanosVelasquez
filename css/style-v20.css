@@ -123,8 +123,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .main-header .navbar {
-  padding: 0.6rem 0;
-  min-height: 70px;
+  padding: 1rem 0;
+  min-height: 90px;
 }
 
 .navbar-brand {
@@ -134,7 +134,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .logo-img {
-  max-height: 55px;
+  max-height: 75px;
   width: auto;
   transition: transform 0.3s ease;
 }
@@ -297,14 +297,14 @@ body {
   background: linear-gradient(135deg, var(--secondary-color) 0%, var(--bg-dark) 100%);
   color: var(--text-primary) !important;
   padding: var(--spacing-sm) 0 var(--spacing-lg) 0;
-  margin-top: 70px;
+  margin-top: 90px;
     position: relative;
     overflow: hidden;
   }
   
 @media (max-width: 991px) {
   #hero {
-    margin-top: 65px;
+    margin-top: 80px;
   }
 }
 
@@ -1961,5 +1961,322 @@ section.visible {
     50% {
       transform: translateY(10px);
     }
+  }
+}
+
+/* ============================================
+   MODAL DE PARTICIPACIÓN
+   ============================================ */
+#modalParticipar .modal-content {
+  background: var(--bg-card) !important;
+  border: 2px solid var(--accent-color);
+  border-radius: var(--border-radius-lg);
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.5),
+    0 0 20px rgba(199, 122, 82, 0.3);
+  overflow: hidden;
+  position: relative;
+}
+
+/* Efecto de borde neón sutil */
+#modalParticipar .modal-content::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: var(--border-radius-lg);
+  background: linear-gradient(45deg, var(--accent-color), var(--accent-light), var(--accent-color));
+  opacity: 0.3;
+  z-index: -1;
+  filter: blur(10px);
+  animation: modal-glow 3s ease-in-out infinite alternate;
+}
+
+@keyframes modal-glow {
+  0% { opacity: 0.2; }
+  100% { opacity: 0.4; }
+}
+
+#modalParticipar .modal-header {
+  background: linear-gradient(135deg, var(--accent-color) 0%, var(--accent-light) 100%);
+  border-bottom: 2px solid var(--accent-color);
+  padding: var(--spacing-md) var(--spacing-lg);
+  position: relative;
+}
+
+#modalParticipar .modal-header::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent-light), transparent);
+}
+
+#modalParticipar .modal-title {
+  color: var(--text-dark) !important;
+  font-weight: 700;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-family: 'Josefin Sans', sans-serif;
+  margin: 0;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+#modalParticipar .btn-close {
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  opacity: 0.8;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+#modalParticipar .btn-close:hover {
+  opacity: 1;
+  background-color: rgba(0, 0, 0, 0.5);
+  transform: rotate(90deg);
+}
+
+#modalParticipar .btn-close:focus {
+  box-shadow: 0 0 0 3px rgba(199, 122, 82, 0.3);
+}
+
+#modalParticipar .modal-body {
+  padding: var(--spacing-lg);
+  background: var(--bg-card);
+}
+
+#modalParticipar .form-label {
+  color: var(--text-dark) !important;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: var(--spacing-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-family: 'Josefin Sans', sans-serif;
+}
+
+#modalParticipar .form-label .text-danger {
+  color: #dc3545 !important;
+  font-weight: 700;
+}
+
+#modalParticipar .form-control {
+  border: 2px solid var(--accent-color);
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--text-dark);
+  transition: all 0.3s ease;
+  font-family: 'Josefin Sans', sans-serif;
+  width: 100%;
+}
+
+#modalParticipar .form-control:focus {
+  border-color: var(--accent-light);
+  box-shadow: 
+    0 0 0 3px rgba(199, 122, 82, 0.2),
+    0 0 15px rgba(199, 122, 82, 0.3);
+  outline: none;
+  background: rgba(255, 255, 255, 1);
+  transform: translateY(-1px);
+}
+
+#modalParticipar .form-control::placeholder {
+  color: var(--text-secondary);
+  opacity: 0.6;
+  font-style: italic;
+}
+
+#modalParticipar .form-control:invalid:not(:placeholder-shown) {
+  border-color: #dc3545;
+  background: rgba(220, 53, 69, 0.05);
+}
+
+#modalParticipar .form-control:valid:not(:placeholder-shown) {
+  border-color: var(--success-color);
+}
+
+#modalParticipar textarea.form-control {
+  resize: vertical;
+  min-height: 80px;
+}
+
+#modalParticipar .modal-footer {
+  background: rgba(238, 238, 238, 0.5);
+  border-top: 2px solid var(--accent-color);
+  padding: var(--spacing-md) var(--spacing-lg);
+  gap: var(--spacing-sm);
+}
+
+#modalParticipar .btn-secondary {
+  background: var(--bg-section);
+  border: 2px solid var(--secondary-color);
+  color: var(--text-primary) !important;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-family: 'Josefin Sans', sans-serif;
+}
+
+#modalParticipar .btn-secondary:hover {
+  background: var(--secondary-color);
+  border-color: var(--secondary-color);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(88, 72, 61, 0.3);
+}
+
+#modalParticipar .btn-primary {
+  background: linear-gradient(135deg, var(--accent-color) 0%, var(--accent-light) 100%);
+  border: 2px solid var(--accent-color);
+  color: var(--text-dark) !important;
+  font-weight: 700;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  padding: 10px 24px;
+  transition: all 0.3s ease;
+  box-shadow: 
+    0 4px 15px rgba(199, 122, 82, 0.3),
+    0 0 8px rgba(199, 122, 82, 0.2);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  font-family: 'Josefin Sans', sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+#modalParticipar .btn-primary::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s ease;
+}
+
+#modalParticipar .btn-primary:hover::before {
+  left: 100%;
+}
+
+#modalParticipar .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 
+    0 6px 20px rgba(199, 122, 82, 0.4),
+    0 0 15px rgba(199, 122, 82, 0.3);
+  background: linear-gradient(135deg, var(--accent-light) 0%, var(--accent-color) 100%);
+  border-color: var(--accent-light);
+}
+
+#modalParticipar .btn-primary:active {
+  transform: translateY(0);
+}
+
+#modalParticipar .btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+#modalParticipar .btn-primary:disabled:hover {
+  transform: none;
+  box-shadow: 
+    0 4px 15px rgba(199, 122, 82, 0.3),
+    0 0 8px rgba(199, 122, 82, 0.2);
+}
+
+#modalParticipar #btnSpinner {
+  margin-left: 8px;
+  color: var(--text-dark);
+}
+
+#modalParticipar .alert {
+  border-radius: 8px;
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+  font-family: 'Josefin Sans', sans-serif;
+  font-weight: 500;
+  border: 2px solid;
+  animation: alertSlideIn 0.3s ease-out;
+}
+
+@keyframes alertSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#modalParticipar .alert-success {
+  background: rgba(76, 175, 80, 0.1);
+  border-color: var(--success-color);
+  color: #2e7d32;
+}
+
+#modalParticipar .alert-danger {
+  background: rgba(220, 53, 69, 0.1);
+  border-color: #dc3545;
+  color: #c62828;
+}
+
+#modalParticipar .alert-warning {
+  background: rgba(255, 193, 7, 0.1);
+  border-color: #ffc107;
+  color: #f57c00;
+}
+
+/* Animación de entrada del modal */
+#modalParticipar.modal.fade .modal-dialog {
+  transition: transform 0.3s ease-out;
+  transform: translate(0, -50px);
+}
+
+#modalParticipar.modal.show .modal-dialog {
+  transform: translate(0, 0);
+}
+
+/* Backdrop personalizado */
+.modal-backdrop {
+  background-color: rgba(4, 4, 4, 0.8);
+  backdrop-filter: blur(5px);
+}
+
+/* Responsive para el modal */
+@media (max-width: 576px) {
+  #modalParticipar .modal-dialog {
+    margin: 1rem;
+  }
+  
+  #modalParticipar .modal-header {
+    padding: var(--spacing-sm) var(--spacing-md);
+  }
+  
+  #modalParticipar .modal-title {
+    font-size: 1.25rem;
+  }
+  
+  #modalParticipar .modal-body {
+    padding: var(--spacing-md);
+  }
+  
+  #modalParticipar .modal-footer {
+    flex-direction: column;
+  }
+  
+  #modalParticipar .modal-footer .btn {
+    width: 100%;
   }
 }

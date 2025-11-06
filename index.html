@@ -68,7 +68,7 @@
                     <a class="navbar-brand navbar-brand-mobile" href="#hero">
                         <img src="img/logo-web.png" alt="Hermanos Velasquez" class="logo-img">
                     </a>
-                    <a class="btn-nav-cta-mobile" href="checkout.php">Quiero Participar</a>
+                    <a class="btn-nav-cta-mobile" href="#" data-bs-toggle="modal" data-bs-target="#modalParticipar">Quiero Participar</a>
                 </div>
                 
                 <!-- Botón Menú Móvil (oculto en móvil, visible en desktop) -->
@@ -96,7 +96,7 @@
                             <a class="nav-link" href="#faq">FAQ</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link btn-nav-cta" href="checkout.php">Quiero Participar</a>
+                            <a class="nav-link btn-nav-cta" href="#" data-bs-toggle="modal" data-bs-target="#modalParticipar">Quiero Participar</a>
                         </li>
                     </ul>
                 </div>
@@ -182,7 +182,7 @@
 
                         <!-- Botón CTA (Oculto por defecto) -->
                         <div class="mt-4 d-none">
-                            <a href="checkout.php" class="btn btn-lg b1 text-uppercase">
+                            <a href="#" class="btn btn-lg b1 text-uppercase" data-bs-toggle="modal" data-bs-target="#modalParticipar">
                                 🎯 Quiero Participar
                             </a>
                         </div>
@@ -481,6 +481,47 @@
 
                 </div>
 
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Participación -->
+    <div class="modal fade" id="modalParticipar" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+        aria-labelledby="modalParticiparLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalParticiparLabel">🎯 Quiero Participar</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="formParticipar">
+                        <div class="mb-3">
+                            <label for="nombreCompleto" class="form-label">Nombre Completo <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" id="nombreCompleto" name="nombreCompleto" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="contacto" class="form-label">Contacto (Teléfono) <span class="text-danger">*</span></label>
+                            <input type="tel" class="form-control" id="contacto" name="contacto" placeholder="Ej: 3001234567" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="correo" class="form-label">Correo Electrónico <span class="text-danger">*</span></label>
+                            <input type="email" class="form-control" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="direccion" class="form-label">Dirección <span class="text-danger">*</span></label>
+                            <textarea class="form-control" id="direccion" name="direccion" rows="3" required></textarea>
+                        </div>
+                        <div id="mensajeResultado" class="alert d-none" role="alert"></div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-primary" id="btnEnviarFormulario">
+                        <span id="btnTexto">Enviar</span>
+                        <span id="btnSpinner" class="spinner-border spinner-border-sm d-none" role="status" aria-hidden="true"></span>
+                    </button>
+                </div>
             </div>
         </div>
     </div>
@@ -1021,6 +1062,7 @@ Políticas de privacidad
     <script src="js/main/notification-v2.js"></script>
     <script src="js/main/scroll-effects.js"></script>
     <script src="js/main/video-handler.js"></script>
+    <script src="js/main/form-participar.js"></script>
 
  <script>
         // 1. Obtener la barra de progreso por su ID (solo si existe)
