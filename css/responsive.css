@@ -1,0 +1,662 @@
+/* ============================================
+   RESPONSIVE STYLES - Mejoras de Responsividad
+   ============================================ */
+
+/* Tablets y pantallas medianas (768px - 991px) */
+@media (max-width: 991px) {
+  :root {
+    --spacing-xl: 2.5rem;
+    --spacing-lg: 2rem;
+    --spacing-md: 1.25rem;
+  }
+
+  /* Header */
+  .main-header .navbar {
+    padding: 0.5rem 0;
+    min-height: 65px;
+  }
+
+  .logo-img {
+    max-height: 50px;
+  }
+
+  /* Hero Section */
+  #hero {
+    margin-top: 65px;
+    padding: var(--spacing-md) 0 var(--spacing-lg) 0;
+  }
+
+  .title-premio {
+    font-size: 1.8rem;
+  }
+
+  .title-premio-mobile {
+    font-size: 1.5rem;
+  }
+
+  /* Títulos de secciones unificados */
+  .title-mas-oportunidades,
+  .title-consulta-fichas,
+  .title-ganadores,
+  .title-faq {
+    font-size: 1.8rem !important;
+  }
+
+  /* Main Section */
+  #main {
+    padding: var(--spacing-md) 0;
+  }
+
+  .card-fichas-bg {
+    padding: var(--spacing-md);
+  }
+
+  /* Consulta de Fichas */
+  .consulta-numeros {
+    padding: var(--spacing-md);
+    margin: var(--spacing-md) auto;
+  }
+
+  /* Video Cards */
+  .video-card-wrapper {
+    padding-top: 130%;
+  }
+
+  /* Footer */
+  .container-footer {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+}
+
+/* Móviles (hasta 768px) */
+@media (max-width: 768px) {
+  :root {
+    --spacing-xl: 2rem;
+    --spacing-lg: 1.5rem;
+    --spacing-md: 1rem;
+    --spacing-sm: 0.5rem;
+  }
+
+  /* Header Móvil */
+  .main-header {
+    padding-bottom: 0;
+  }
+
+  .main-header .navbar {
+    padding: 0.4rem 0;
+    min-height: 60px;
+  }
+
+  .main-header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  /* Ocultar logo desktop en móvil */
+  .navbar-brand-desktop {
+    display: none !important;
+  }
+
+  /* Logo y Botón CTA en móvil */
+  .header-mobile-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 0.5rem;
+  }
+
+  .navbar-brand-mobile {
+    display: flex !important;
+    flex: 1;
+  }
+
+  .navbar-brand {
+    flex: 1;
+  }
+
+  .logo-img {
+    max-height: 45px;
+  }
+
+  /* Botón CTA móvil */
+  .btn-nav-cta-mobile {
+    display: block !important;
+    background: linear-gradient(135deg, var(--accent-color) 0%, var(--accent-light) 100%) !important;
+    color: var(--text-dark) !important;
+    font-weight: 700 !important;
+    border-radius: 20px !important;
+    padding: 0.4rem 0.8rem !important;
+    font-size: 0.75rem !important;
+    white-space: nowrap;
+    text-decoration: none !important;
+    box-shadow: var(--shadow-md);
+    transition: all 0.3s ease;
+    z-index: 10;
+    position: relative;
+  }
+
+  .btn-nav-cta-mobile:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-glow);
+    color: var(--text-dark) !important;
+  }
+
+  /* Ocultar menú hamburguesa en móvil */
+  .navbar-toggler {
+    display: none !important;
+  }
+
+  /* Ocultar menú desktop en móvil */
+  .navbar-collapse {
+    display: none !important;
+  }
+
+  /* Menú móvil visible */
+  .mobile-nav {
+    display: block;
+    width: 100%;
+    background: rgba(4, 4, 4, 0.98);
+    border-top: 1px solid rgba(199, 122, 82, 0.3);
+    padding: 0.5rem 0;
+  }
+
+  .mobile-nav-list {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+  }
+
+  .mobile-nav-item {
+    flex: 1;
+    min-width: 80px;
+    text-align: center;
+  }
+
+  .mobile-nav-link {
+    display: block;
+    color: var(--text-primary) !important;
+    font-weight: 500;
+    padding: 0.5rem 0.3rem !important;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-size: 0.85rem;
+    text-decoration: none !important;
+  }
+
+  .mobile-nav-link:hover {
+    color: var(--accent-color) !important;
+    background: rgba(199, 122, 82, 0.15);
+  }
+
+  .nav-link {
+    font-size: 0.9rem;
+    padding: 0.3rem 0.6rem !important;
+  }
+
+  /* Hero Section - Ajustar margen por el menú móvil */
+  #hero {
+    margin-top: 100px;
+    padding: var(--spacing-sm) 0 var(--spacing-md) 0;
+    min-height: auto;
+  }
+
+  #hero .container {
+    text-align: center;
+  }
+
+  #hero .row {
+    justify-content: center;
+  }
+
+  .hero-content {
+    padding: var(--spacing-md) 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .title-premio {
+    font-size: 1.5rem;
+    line-height: 1.3;
+  }
+
+  .title-premio-mobile {
+    font-size: 1.3rem;
+  }
+
+  .title-countdown {
+    font-size: 1rem;
+  }
+
+  .timer {
+    font-size: 2rem !important;
+  }
+
+  /* Títulos de secciones unificados - Móvil */
+  .title-mas-oportunidades,
+  .title-consulta-fichas,
+  .title-ganadores,
+  .title-faq {
+    font-size: 1.5rem !important;
+    margin-bottom: var(--spacing-sm) !important;
+  }
+
+  /* Main Section */
+  #main {
+    padding: var(--spacing-md) 0;
+  }
+
+  #main .container {
+    text-align: center;
+  }
+
+  #main .row {
+    justify-content: center;
+  }
+
+  #main .col-12,
+  #main .col-lg-6 {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .text-fichas-premiadas {
+    font-size: 1.2rem;
+  }
+
+  .text-pago-inmediato {
+    font-size: 0.95rem;
+    padding: 0.25rem 0.6rem;
+  }
+
+  .chip {
+    width: 60px;
+    height: 60px;
+    font-size: 0.9rem;
+  }
+
+  .chip span {
+    font-size: 1rem;
+  }
+
+  /* Consulta de Fichas */
+  .consulta-numeros {
+    padding: var(--spacing-md);
+    margin: var(--spacing-md) auto;
+    border-radius: var(--border-radius);
+  }
+
+  .consulta-numeros .card {
+    padding: var(--spacing-md);
+  }
+
+  .consulta-numeros .form-control {
+    padding: 10px 14px;
+    font-size: 0.9rem;
+  }
+
+  .consulta-numeros .btn-primary {
+    padding: 10px 16px;
+    font-size: 0.9rem;
+  }
+
+  /* Video Cards - Espaciado lateral */
+  #ganadores .container {
+    padding-left: var(--spacing-md);
+    padding-right: var(--spacing-md);
+  }
+
+  #ganadores .row.g-4 {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .video-card {
+    margin: 0;
+    padding: 0 var(--spacing-xs);
+  }
+
+  .video-card-wrapper {
+    padding-top: 140%;
+    margin: 0;
+  }
+
+  .video-card-title {
+    padding: var(--spacing-sm);
+  }
+
+  .video-card-title h5 {
+    font-size: 1rem;
+  }
+
+  /* FAQ */
+  .bgFaq .card-header {
+    padding: var(--spacing-sm) var(--spacing-md);
+  }
+
+  .bgFaq .card-header h4 {
+    font-size: 1rem;
+  }
+
+  .bgFaq .card-body {
+    padding: var(--spacing-md);
+    font-size: 0.95rem;
+  }
+
+  .bgFaq .card-body p {
+    text-align: justify;
+  }
+
+  /* Footer */
+  .main-footer {
+    text-align: center;
+  }
+
+  .container-footer {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md);
+    text-align: center;
+  }
+
+  .footer-section {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Footer: Enlaces Rápidos y Contáctanos en la misma línea en móvil */
+  .footer-links-contact {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-md);
+    text-align: left !important;
+    align-items: start !important;
+    grid-column: span 1 !important;
+  }
+
+  .footer-subsection {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .footer-subsection .footer-subtitle {
+    margin-bottom: var(--spacing-sm);
+    text-align: left;
+  }
+
+  .footer-subsection .footer-links {
+    text-align: left;
+  }
+
+  .footer-subsection .contact-info {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+
+  .footer-bottom {
+    padding: var(--spacing-sm) 0;
+  }
+
+  .footer-bottom .row {
+    text-align: center;
+  }
+
+  .footer-bottom .col-md-6 {
+    margin-bottom: var(--spacing-xs);
+  }
+
+  /* Footer - Logo más grande */
+  .footer-logo {
+    max-height: 75px;
+  }
+
+  /* Footer - Iconos de contacto pegados al texto y centrado */
+  .contact-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-sm);
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .contact-item {
+    gap: 0.5rem;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: auto;
+    max-width: 90%;
+    margin: 0 auto;
+    min-height: 1.5rem;
+  }
+
+  .contact-item i {
+    margin-top: 0;
+    padding-top: 0;
+    flex-shrink: 0;
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    line-height: 1.5;
+    width: 25px;
+    min-width: 25px;
+    height: 1.5em;
+    box-sizing: border-box;
+    position: relative;
+    top: 0;
+    font-size: 1.2rem;
+    vertical-align: top;
+  }
+
+  .contact-item i::before {
+    line-height: 1.5;
+    display: inline-block;
+    vertical-align: top;
+  }
+  
+  /* Asegurar alineación específica para todos los iconos de contacto */
+  .contact-item i.bi-telephone-fill,
+  .contact-item i.bi-envelope-fill,
+  .contact-item i.bi-whatsapp {
+    display: inline-flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    line-height: 1.5;
+    height: 1.5em;
+    margin-top: 0;
+    padding-top: 0;
+    top: 0;
+    vertical-align: top;
+    font-size: 1.2rem;
+  }
+
+  .contact-item a {
+    text-align: left;
+    flex: 0 1 auto;
+    margin-top: 0;
+    padding-top: 0;
+    line-height: 1.5;
+    display: inline-block;
+    vertical-align: top;
+  }
+  
+  /* Mover WhatsApp un poco hacia la izquierda en móvil */
+  .contact-item:has(.bi-whatsapp) {
+    margin-left: -10px;
+  }
+  
+  /* Alternativa si :has no funciona en algunos navegadores */
+  .contact-item:last-child {
+    margin-left: -10px;
+  }
+
+  /* Botones sociales flotantes - Alineados y separados */
+  .btn-social {
+    width: 45px;
+    height: 45px;
+    right: 15px;
+  }
+
+  .btn-social img,
+  .btn-social svg {
+    width: 45px;
+    height: 45px;
+  }
+
+  .btn-instagram {
+    bottom: 140px;
+  }
+
+  .btn-whatsapp {
+    bottom: 85px;
+  }
+
+  .btn-facebook {
+    bottom: 30px;
+  }
+  
+  /* Scroll to top - Alineado con botones sociales */
+  .scroll-to-top {
+    width: 45px;
+    height: 45px;
+    font-size: 1.1rem;
+    right: 15px;
+    bottom: 195px;
+  }
+  
+  .scroll-to-top i {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+/* Móviles pequeños (hasta 576px) */
+@media (max-width: 576px) {
+  :root {
+    --spacing-xl: 1.5rem;
+    --spacing-lg: 1.25rem;
+    --spacing-md: 0.75rem;
+  }
+
+  /* Títulos de secciones - Móvil pequeño */
+  .title-mas-oportunidades,
+  .title-consulta-fichas,
+  .title-ganadores,
+  .title-faq {
+    font-size: 1.3rem !important;
+    letter-spacing: 0.3px !important;
+  }
+
+  .title-premio {
+    font-size: 1.2rem;
+  }
+
+  .title-premio-mobile {
+    font-size: 1.1rem;
+  }
+
+  /* Hero */
+  .casino-frame-timer {
+    padding: var(--spacing-sm);
+  }
+
+  .timer {
+    font-size: 1.5rem !important;
+  }
+
+  /* Chips */
+  .chip {
+    width: 50px;
+    height: 50px;
+    font-size: 0.8rem;
+  }
+
+  .chip span {
+    font-size: 0.9rem;
+  }
+
+  /* Video Cards */
+  .video-card-wrapper {
+    padding-top: 130%;
+  }
+
+  /* Formularios */
+  .consulta-numeros .form-control,
+  .consulta-numeros .btn-primary {
+    font-size: 0.85rem;
+    padding: 8px 12px;
+  }
+
+  /* Footer */
+  .footer-logo {
+    max-height: 65px;
+  }
+
+  .footer-title {
+    font-size: 1.2rem;
+  }
+
+  .footer-subtitle {
+    font-size: 1rem;
+  }
+
+  .contact-item {
+    font-size: 0.85rem;
+  }
+
+  .payment-logo {
+    max-height: 50px;
+  }
+}
+
+/* Pantallas muy grandes (más de 1400px) */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+
+  .title-mas-oportunidades,
+  .title-consulta-fichas,
+  .title-ganadores,
+  .title-faq {
+    font-size: 2.5rem;
+  }
+}
+
+/* Ajustes para orientación landscape en móviles */
+@media (max-width: 768px) and (orientation: landscape) {
+  #hero {
+    min-height: auto;
+    padding: var(--spacing-sm) 0;
+  }
+
+  .title-premio {
+    font-size: 1.3rem;
+  }
+
+  .video-card-wrapper {
+    padding-top: 100%;
+  }
+}
+
